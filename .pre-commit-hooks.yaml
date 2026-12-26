@@ -1,0 +1,10 @@
+-   id: arbitre
+    name: 'arbitre'
+    description: ''
+    entry: arbitre
+    language: python
+    'files': ^(\.github/workflows/.*\.ya?ml|\.github/dependabot\.ya?ml|(.*/)?action\.ya?ml)$
+    args: []
+    require_serial: false
+    additional_dependencies: []
+    minimum_pre_commit_version: '0'
