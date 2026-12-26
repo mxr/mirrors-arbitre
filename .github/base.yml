@@ -1,0 +1,4 @@
+stack: [mirror]
+opt:
+  mirror:
+    command: pre-commit-mirror . --language python --package-name arbitre --files-regex '^(\.github/workflows/.*\.ya?ml|\.github/dependabot\.ya?ml|(.*/)?action\.ya?ml)$'
